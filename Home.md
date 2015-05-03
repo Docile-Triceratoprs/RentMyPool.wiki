@@ -1,13 +1,13 @@
 Welcome to the RentMyPool wiki!
 
-1) Create User Authentication.
--Create login page
+1 Create User Authentication.
+  -Create login page
     -login page should have an option to sign in as a renter or lister
     -should redirect you to renter or lister profile page when authentication is completed
--Create signup page
--Create user sessions
--Hash/Salt passwords
--Create user/password schema in mongo
+  -Create signup page
+  -Create user sessions
+  -Hash/Salt passwords
+  -Create user/password schema in mongo
 
 2) Create payment methods
 -page for payments info (Maybe does a lot of this for you)
